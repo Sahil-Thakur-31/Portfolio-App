@@ -48,7 +48,6 @@ export function Navbar({ username, userName = "" }: { username?: string; userNam
             <Link href={`${homeHref}#experience`} className="hover:text-theme-text transition-colors">{t("Navbar.experience") || "Experience"}</Link>
             <Link href={`${homeHref}#projects`} className="hover:text-theme-text transition-colors">{t("Navbar.projects") || "Projects"}</Link>
             <Link href={`${homeHref}/guestbook`} className="hover:text-theme-text transition-colors">{t("Navbar.guestbook") || "Guestbook"}</Link>
-            <Link href={`${homeHref}/stats`} className="hover:text-theme-text transition-colors">{t("Navbar.stats") || "Stats"}</Link>
             <Link href="/admin" className="text-theme-accent-teal hover:text-theme-accent-teal/70 transition-colors">
               {t("Navbar.admin") || "Admin"}
             </Link>

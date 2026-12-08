@@ -32,7 +32,7 @@ export default async function RootLayout({
 }) {
 
   return (
-    <html lang="en" className={`${outfit.variable} ${pacifico.variable} scroll-smooth`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${outfit.variable} ${pacifico.variable} scroll-smooth`}>
       <body className="antialiased text-theme-text min-h-screen flex flex-col justify-between selection:bg-theme-accent-teal/30">
         <LanguageProvider>
           <TerminalProvider>
